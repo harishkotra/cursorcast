@@ -1,7 +1,37 @@
+# Dependencies
 node_modules/
+
+# Build output
 dist/
 dist-server/
+*.tsbuildinfo
+
+# Local run recordings (regenerate with: node scripts/verify.mjs "<task>")
+# The three evidence runs below are force-added to git and stay tracked.
 runs/*.json
-!runs/.gitkeep
-# screenshots/ is committed as README evidence
+!runs/kxy597zg.json
+!runs/t4g4l85h.json
+!runs/vn23gbhc.json
+
+# Environment & secrets (API keys live in the browser's localStorage, never in repo)
+.env
+.env.*
+!.env.example
+
+# Logs & temp files
+*.log
+logs/
+*.tmp
+dbg*.mjs
+coverage/
+
+# OS & editor files
 .DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Local-only launch drafts (not published to GitHub)
+blog-cursorcast.md
+x-thread-cursorcast.md
+linkedin-post-cursorcast.md

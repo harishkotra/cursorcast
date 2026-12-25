@@ -30,6 +30,15 @@ function fmtTime(ms: number): string {
   return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}.${String(ms % 1000).padStart(3, '0')}`;
 }
 
+function SiteFooter() {
+  return (
+    <footer className="site-footer">
+      Built By <a href="https://harishkotra.me">Harish Kotra</a> ·{' '}
+      <a href="https://dailybuild.xyz">Checkout my other builds</a>
+    </footer>
+  );
+}
+
 function drawFrame(canvas: HTMLCanvasElement | null, frame: Frame | undefined) {
   if (!canvas || !frame) return;
   const img = new Image();
@@ -146,6 +155,7 @@ function ReplayPage({ id }: { id: string }) {
           <p className="meta" style={{ marginTop: 12 }}><a className="link" href="/">Record your own run →</a></p>
         </>
       )}
+      <SiteFooter />
     </div>
   );
 }
@@ -379,6 +389,7 @@ function LivePage() {
           </div>
         </div>
       </div>
+      <SiteFooter />
     </div>
   );
 }
