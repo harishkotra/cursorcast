@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-server/
+runs/*.json
+!runs/.gitkeep
+# screenshots/ is committed as README evidence
+.DS_Store

@@ -1,0 +1,6 @@
+[
+  { "url": "https://en.wikipedia.org", "label": "Wikipedia" },
+  { "url": "https://news.ycombinator.com", "label": "Hacker News" },
+  { "url": "https://dailybuild.xyz", "label": "DailyBuild" },
+  { "url": "https://wttr.in", "label": "Weather (wttr.in)" }
+]
